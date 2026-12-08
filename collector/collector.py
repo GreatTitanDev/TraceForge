@@ -7,7 +7,7 @@ from datetime import datatime, timezone
 
 BASE_DIR = Path(r"C:/TraceForge")
 
-EXPORT_SCRIPT BASE_DIR / "scripts" / "export-evidence.ps1"
+EXPORT_SCRIPT = BASE_DIR / "scripts" / "export-evidence.ps1"
 EVIDENCE_FILE = BASE_DIR / "evidence" / "sysmon-export.json"
 MANIFEST_FILE = BASE_DIR / "evidence" / "manifest.json"
 

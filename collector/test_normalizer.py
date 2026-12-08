@@ -9,7 +9,7 @@ evidence_file = BASE_DIR / "evidence" / "sysmon-export.json"
 
 records = json.loads(evidence_file.read_text(encoding="utf-8-sig"))
 
-if instance(records, dict):
+if isinstance(records, dict):
     records = [records]
 
 normalized = []
@@ -27,7 +27,7 @@ output_file.write_text(
     encoding="utf-8"
 )
 
-prin("\n ============= Normalization =============")
+print("\n ============= Normalization =============")
 print(f"Original records: {len(records)}")
 print(f"Normalized records: {len(normalized)}")
 print(f"Failed records: {len(records) - len(normalized)}")

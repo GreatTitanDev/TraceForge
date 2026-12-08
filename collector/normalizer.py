@@ -1,19 +1,19 @@
+
 import xml.etree.ElementTree as ET
+
 
 def normalize_event(record):
     root = ET.fromstring(record["RawXml"])
 
-    system = root.find("System")
-    event_data = root.find("EventData")
-
     fields = {}
 
-    if event_data is not None:
-        for item in event_data.findall("Data"):
+    for item in root.iter():
+        if item.tag.endswith("Data"):
             name = item.get("Name")
 
             if name:
                 fields[name] = item.text
+
     return {
         "event_id": int(record["EventId"]),
         "record_id": int(record["RecordId"]),

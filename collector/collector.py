@@ -2,7 +2,7 @@ import json
 import hashlib
 import subprocess
 from pathlib import Path
-from collecions import Counter
+from collections import Counter
 from datetime import datatime, timezone
 
 BASE_DIR = Path(r"C:/TraceForge")

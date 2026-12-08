@@ -3,7 +3,7 @@ import hashlib
 import subprocess
 from pathlib import Path
 from collections import Counter
-from datetime import datatime, timezone
+from datetime import datetime, timezone
 
 BASE_DIR = Path(r"C:/TraceForge")
 

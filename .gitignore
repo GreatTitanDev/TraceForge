@@ -9,6 +9,8 @@ coverage/
 .target/
 target/
 evidence/
+collector/_pycache_/
+Sysmon/
 
 .env
 .env.*
